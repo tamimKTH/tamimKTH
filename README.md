@@ -1,6 +1,6 @@
 # Majed Tamim
 
-Chief Technology Officer at **Flo Pay AB**, part of **Northmill Group**, based in Stockholm.
+Chief Technology Officer at **Tendavo**, based in Stockholm. Before that I was CTO at **Flo Pay AB**.
 
 I lead technology strategy, architecture, engineering execution and technical direction across fintech, payments and commerce platforms.
 
